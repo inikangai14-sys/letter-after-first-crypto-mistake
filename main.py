@@ -9,13 +9,13 @@ written exactly at its character limit as authored.
 import os
 
 LETTER = (
-    "Hey. You bought near $50,000 yesterday because everyone was buying, "
-    "and woke up to $48,000. That drop in your stomach? I've felt it too. "
-    "Here's the one thing I kept: never buy anything on the day you first "
-    "hear about it. Sleep on it once. If it's still a good idea tomorrow, "
-    "it'll still be there. The price will do what it does \u2014 your next "
-    "move is yours. You haven't ruined anything. You just paid for a "
-    "lesson, and this one is worth keeping."
+    "Hey. You bought near $50,000 yesterday after watching it climb all "
+    "week, scared to miss out, and woke up to $48,000. That drop in your "
+    "stomach? I've felt it too. Here's the one thing I kept: never buy "
+    "anything on the day you first hear about it. Sleep on it once. If "
+    "it's still a good idea tomorrow, it'll still be there. The price will "
+    "do what it does \u2014 your next move is yours. You haven't ruined "
+    "anything. Next time, sleep first. Then decide."
 )
 
 
