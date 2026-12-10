@@ -9,15 +9,13 @@ written exactly at its character limit as authored.
 import os
 
 LETTER = (
-    "Hey. You bought near $50,000 yesterday after watching it climb all "
-    "week, scared to miss out, and woke up to $48,000. That drop in your "
-    "stomach? I've felt it too. Here's the one thing I kept: never buy "
-    "the day the climb scares you into it. Sleep on it once. If "
-    "it's still a good idea tomorrow, it'll still be there. You caught "
-    "the fear \u2014 just a day late. Next time you'll spot it before "
-    "your finger hits buy, and that's the whole skill: recognizing it "
-    "in time. The $2,000 is tuition, not a verdict. You know what it "
-    "feels like now. Trust that."
+    "Hey. You sold to stop the bleeding, and then you watched it climb all "
+    "the way back without you. That 'why did I do that' loop \u2014 I've lived "
+    "in it. Here's the one thing I kept: when you sell, write down why in "
+    "one sentence. 'I was scared' is an honest sentence. Next time fear "
+    "shows up, you'll recognize it by name instead of obeying it. You "
+    "didn't fail. You just met your fear for the first time \u2014 and now you "
+    "know its face."
 )
 
 
